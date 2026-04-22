@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="#f8fafc" />
+<text x="550.0" y="36" text-anchor="middle" font-size="26" font-family="Arial, sans-serif" fill="#0f172a">Classification Model Comparison</text>
+<line x1="110" y1="70" x2="110" y2="550" stroke="#334155" stroke-width="2" />
+<line x1="110" y1="550" x2="1070" y2="550" stroke="#334155" stroke-width="2" />
+<line x1="104" y1="550.00" x2="110" y2="550.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="554.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">0.0</text>
+<line x1="110" y1="550.00" x2="1070" y2="550.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="104" y1="454.00" x2="110" y2="454.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="458.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">0.2</text>
+<line x1="110" y1="454.00" x2="1070" y2="454.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="104" y1="358.00" x2="110" y2="358.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="362.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">0.4</text>
+<line x1="110" y1="358.00" x2="1070" y2="358.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="104" y1="262.00" x2="110" y2="262.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="266.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">0.6</text>
+<line x1="110" y1="262.00" x2="1070" y2="262.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="104" y1="166.00" x2="110" y2="166.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="170.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">0.8</text>
+<line x1="110" y1="166.00" x2="1070" y2="166.00" stroke="#e2e8f0" stroke-width="1" />
+<line x1="104" y1="70.00" x2="110" y2="70.00" stroke="#334155" stroke-width="1" />
+<text x="96" y="74.00" text-anchor="end" font-size="12" font-family="Arial, sans-serif" fill="#475569">1.0</text>
+<line x1="110" y1="70.00" x2="1070" y2="70.00" stroke="#e2e8f0" stroke-width="1" />
+<text x="177.20" y="614" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#0f172a" transform="rotate(20 177.20,614)">random_forest</text>
+<rect x="138.80" y="110.68" width="40.00" height="439.32" fill="#0f766e" rx="4" />
+<text x="158.80" y="104.68" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.92</text>
+<rect x="184.80" y="109.34" width="40.00" height="440.66" fill="#2563eb" rx="4" />
+<text x="204.80" y="103.34" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.92</text>
+<rect x="230.80" y="90.26" width="40.00" height="459.74" fill="#f97316" rx="4" />
+<text x="250.80" y="84.26" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.96</text>
+<text x="369.20" y="614" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#0f172a" transform="rotate(20 369.20,614)">knn</text>
+<rect x="330.80" y="123.33" width="40.00" height="426.67" fill="#0f766e" rx="4" />
+<text x="350.80" y="117.33" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.89</text>
+<rect x="376.80" y="125.08" width="40.00" height="424.92" fill="#2563eb" rx="4" />
+<text x="396.80" y="119.08" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.89</text>
+<rect x="422.80" y="106.88" width="40.00" height="443.12" fill="#f97316" rx="4" />
+<text x="442.80" y="100.88" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.92</text>
+<text x="561.20" y="614" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#0f172a" transform="rotate(20 561.20,614)">naive_bayes</text>
+<rect x="522.80" y="131.94" width="40.00" height="418.06" fill="#0f766e" rx="4" />
+<text x="542.80" y="125.94" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.87</text>
+<rect x="568.80" y="132.95" width="40.00" height="417.05" fill="#2563eb" rx="4" />
+<text x="588.80" y="126.95" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.87</text>
+<rect x="614.80" y="92.86" width="40.00" height="457.14" fill="#f97316" rx="4" />
+<text x="634.80" y="86.86" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.95</text>
+<text x="753.20" y="614" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#0f172a" transform="rotate(20 753.20,614)">logistic_regression</text>
+<rect x="714.80" y="134.00" width="40.00" height="416.00" fill="#0f766e" rx="4" />
+<text x="734.80" y="128.00" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.87</text>
+<rect x="760.80" y="132.95" width="40.00" height="417.05" fill="#2563eb" rx="4" />
+<text x="780.80" y="126.95" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.87</text>
+<rect x="806.80" y="93.38" width="40.00" height="456.62" fill="#f97316" rx="4" />
+<text x="826.80" y="87.38" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.95</text>
+<text x="945.20" y="614" text-anchor="middle" font-size="12" font-family="Arial, sans-serif" fill="#0f172a" transform="rotate(20 945.20,614)">decision_tree</text>
+<rect x="906.80" y="199.52" width="40.00" height="350.48" fill="#0f766e" rx="4" />
+<text x="926.80" y="193.52" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.73</text>
+<rect x="952.80" y="203.77" width="40.00" height="346.23" fill="#2563eb" rx="4" />
+<text x="972.80" y="197.77" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.72</text>
+<rect x="998.80" y="200.13" width="40.00" height="349.87" fill="#f97316" rx="4" />
+<text x="1018.80" y="194.13" text-anchor="middle" font-size="11" font-family="Arial, sans-serif" fill="#334155">0.73</text>
+<rect x="850.00" y="36.00" width="14.00" height="14.00" fill="#0f766e" rx="4" />
+<text x="872" y="48" font-size="13" font-family="Arial, sans-serif" fill="#0f172a">F1</text>
+<rect x="850.00" y="60.00" width="14.00" height="14.00" fill="#2563eb" rx="4" />
+<text x="872" y="72" font-size="13" font-family="Arial, sans-serif" fill="#0f172a">ACCURACY</text>
+<rect x="850.00" y="84.00" width="14.00" height="14.00" fill="#f97316" rx="4" />
+<text x="872" y="96" font-size="13" font-family="Arial, sans-serif" fill="#0f172a">ROC_AUC</text>
+</svg>
