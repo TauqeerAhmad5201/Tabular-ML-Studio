@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 
 from .data import load_dataset
 from .pipeline import train_and_evaluate_many
-from .visualize import plot_model_comparison
+from .visualize import build_comparison_graph_suite
 
 
 DEFAULT_MODELS = [
@@ -51,7 +51,7 @@ def _run_domain(
         output_dir=str(domain_output_dir),
     )
 
-    plot_path = plot_model_comparison(summary_path, str(domain_output_dir))
+    graph_paths = build_comparison_graph_suite(summary_path, str(domain_output_dir))
     best = results_df.iloc[0].to_dict()
     baseline = _baseline_accuracy(df[target_col], test_size=test_size, random_state=random_state)
 
@@ -62,7 +62,8 @@ def _run_domain(
         "best": best,
         "baseline": baseline,
         "summary_path": summary_path,
-        "plot_path": plot_path,
+        "plot_path": graph_paths["grouped"],
+        "graph_paths": graph_paths,
         "saved_models": saved_models,
     }
 
@@ -89,7 +90,9 @@ def _build_markdown(results: list[dict]) -> str:
                 f"- Baseline accuracy: {result['baseline']:.4f}",
                 f"- Lift over baseline: {lift:+.4f}",
                 f"- Comparison table: {result['summary_path']}",
-                f"- Comparison chart: {result['plot_path']}",
+                f"- Grouped comparison chart: {result['graph_paths']['grouped']}",
+                f"- F1 ranking chart: {result['graph_paths']['ranking_f1']}",
+                f"- Metric heatmap chart: {result['graph_paths']['heatmap']}",
                 "",
             ]
         )
@@ -154,9 +157,13 @@ def main():
 
     print("Domain workflow complete")
     print(f"Heart table: {heart_result['summary_path']}")
-    print(f"Heart chart: {heart_result['plot_path']}")
+    print(f"Heart grouped chart: {heart_result['graph_paths']['grouped']}")
+    print(f"Heart ranking chart: {heart_result['graph_paths']['ranking_f1']}")
+    print(f"Heart heatmap chart: {heart_result['graph_paths']['heatmap']}")
     print(f"Diabetes table: {diabetes_result['summary_path']}")
-    print(f"Diabetes chart: {diabetes_result['plot_path']}")
+    print(f"Diabetes grouped chart: {diabetes_result['graph_paths']['grouped']}")
+    print(f"Diabetes ranking chart: {diabetes_result['graph_paths']['ranking_f1']}")
+    print(f"Diabetes heatmap chart: {diabetes_result['graph_paths']['heatmap']}")
     print(f"Combined report: {report_path}")
 
 

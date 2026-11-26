@@ -12,7 +12,9 @@
 - Baseline accuracy: 0.5410
 - Lift over baseline: +0.3770
 - Comparison table: artifacts/heart/model_comparison.csv
-- Comparison chart: artifacts/heart/model_comparison.svg
+- Grouped comparison chart: artifacts/heart/model_comparison.svg
+- F1 ranking chart: artifacts/heart/model_ranking_f1.svg
+- Metric heatmap chart: artifacts/heart/model_metric_heatmap.svg
 
 ## Diabetes
 - Dataset: data/diabetes.csv
@@ -26,7 +28,9 @@
 - Baseline accuracy: 0.6494
 - Lift over baseline: +0.1104
 - Comparison table: artifacts/diabetes/model_comparison.csv
-- Comparison chart: artifacts/diabetes/model_comparison.svg
+- Grouped comparison chart: artifacts/diabetes/model_comparison.svg
+- F1 ranking chart: artifacts/diabetes/model_ranking_f1.svg
+- Metric heatmap chart: artifacts/diabetes/model_metric_heatmap.svg
 
 ## Presentation Notes
 - Heart disease results are usually stronger due to clearer separation in this dataset.
